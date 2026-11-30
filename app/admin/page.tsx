@@ -4,6 +4,7 @@ import { FormEvent, useCallback, useEffect, useMemo, useState } from "react";
 import { CalendarDays, Check, CheckCircle2, Copy, CreditCard, ExternalLink, LogOut, Mail, RefreshCw, ShieldCheck } from "lucide-react";
 import { SUPABASE_PUBLISHABLE_KEY, SUPABASE_URL, supabaseHeaders } from "../../lib/supabaseConfig";
 import PropertyEditor from "./PropertyEditor";
+import OwnerLeads from "./OwnerLeads";
 import styles from "./admin.module.css";
 
 type Session = { access_token: string; refresh_token?: string; user: { email?: string; app_metadata?: { role?: string } } };
@@ -305,6 +306,7 @@ export default function BookingAdminPage() {
       <section className={styles.heading}><div><p>Private workspace</p><h1>Owner dashboard</h1></div><span><ShieldCheck size={16} /> Private owner access</span></section>
       {notice && <div className={styles.notice}><Check size={16} /> {notice}</div>}{error && <div className={styles.error} role="alert">{error}</div>}
       <section className={styles.panel}><details><summary>Dashboard help</summary><p>Open a section in Your property, edit the details, then select Save changes. View public listing opens the updated page. Rates apply to new approvals; existing reservation totals stay unchanged.</p><p>Upload JPG, PNG, or WebP photos under 10 MB, select the cover and preview images, and save to publish. Update your house rules when changing occupancy or booking limits.</p><p>Your Stripe account remains yours. Your website manager will provide the separate activation instructions. Never enter payment keys or door codes in listing content. Stripe payments confirm automatically; cancelling a reservation does not refund a payment.</p></details></section>
+      <OwnerLeads key={session.user.email} token={session.access_token} />
       <PropertyEditor token={session.access_token} />
       <section className={styles.stats}>
         <article><small>New requests</small><strong>{statusCounts.new ?? 0}</strong></article>
