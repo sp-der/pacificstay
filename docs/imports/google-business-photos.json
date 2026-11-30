@@ -1,0 +1,42 @@
+[
+  {
+    "source": "beach-baby/beach-baby-01.webp",
+    "file": "beach-baby-cover.jpg",
+    "width": 1350,
+    "height": 900,
+    "bytes": 395227,
+    "sha256": "387737ad961b25feeff01fc7a92aa3e07b50088eb5ced3bc071aeeff0320c736"
+  },
+  {
+    "source": "beach-baby/beach-baby-42.webp",
+    "file": "beach-baby-coastline.jpg",
+    "width": 1280,
+    "height": 960,
+    "bytes": 410571,
+    "sha256": "4d1f061e73b37686d08c9fdb325518e9a496cbe1547091af27b23412c17e0fda"
+  },
+  {
+    "source": "chestnut/Exterior (0).webp",
+    "file": "chestnut-outdoor-lounge.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 483385,
+    "sha256": "6f28ae06deb5996f4bfef425876fabd20514bd1bf86201666a669eabd199e928"
+  },
+  {
+    "source": "chestnut/Bedroom2 (1).webp",
+    "file": "chestnut-bedroom.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 295470,
+    "sha256": "3004515169f8bc5ac863f88947640d2f36325f83045fcfb52d5f3d75568da41c"
+  },
+  {
+    "source": "new-listing-1798660872755121079/listing-01.webp",
+    "file": "casa-del-cactus-garden.jpg",
+    "width": 1500,
+    "height": 2000,
+    "bytes": 1395207,
+    "sha256": "1a2b8465d542d4012109461ad81e2f338326a44d7b3bea01488ce40adee0ac49"
+  }
+]
