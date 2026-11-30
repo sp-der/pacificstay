@@ -13,6 +13,8 @@ import {
   X,
 } from "lucide-react";
 import { useState } from "react";
+import OwnerInquiry from "./OwnerInquiry";
+import MarketingAnalytics from "./MarketingAnalytics";
 
 const PUBLIC_EMAIL = "info@pacificstayproperties.com";
 
@@ -401,6 +403,8 @@ export default function HomePage() {
         </div>
       </section>
 
+      <OwnerInquiry />
+      <MarketingAnalytics />
       <section className="contact-section personal-contact-section" id="contact">
         <div className="shell personal-contact-grid">
           <div className="contact-person-card">
@@ -422,7 +426,7 @@ export default function HomePage() {
             <a href="tel:+17604296633"><Phone size={19} /><span><small>Call Jami</small>760-429-6633</span></a>
             <a href={`mailto:${PUBLIC_EMAIL}`}><Mail size={19} /><span><small>Email</small>{PUBLIC_EMAIL}</span></a>
             <div><MapPin size={19} /><span><small>Service area</small>North County Coastal</span></div>
-            <a className="button button-light" href={`mailto:${PUBLIC_EMAIL}?subject=Vacation%20rental%20management%20inquiry`}>
+            <a className="button button-light" href="#owner-inquiry">
               Discuss your rental <ArrowRight size={17} />
             </a>
           </div>
