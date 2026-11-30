@@ -26,6 +26,7 @@ export const metadata: Metadata = {
     url: "https://pacificstayproperties.com",
     locale: "en_US",
   },
+  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
   icons: {
     icon: "/PSP.png",
     shortcut: "/PSP.png",
