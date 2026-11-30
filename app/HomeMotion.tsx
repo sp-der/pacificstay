@@ -101,7 +101,8 @@ export default function HomeMotion() {
       window.cancelAnimationFrame(cinematicScrollFrame);
 
       const startY = window.scrollY;
-      const targetY = destination.getBoundingClientRect().top + window.scrollY;
+      const scrollMargin = Number.parseFloat(window.getComputedStyle(destination).scrollMarginTop) || 0;
+      const targetY = Math.max(0, destination.getBoundingClientRect().top + window.scrollY - scrollMargin);
       const distance = targetY - startY;
       const duration = Math.min(1500, Math.max(1050, Math.abs(distance) * 0.22));
       const startTime = performance.now();
@@ -125,7 +126,7 @@ export default function HomeMotion() {
 
     const discussPropertyButton = heroActionButtons[1];
 
-    const handleDiscussProperty = (event: MouseEvent) => cinematicScrollTo("contact", event);
+    const handleDiscussProperty = (event: MouseEvent) => cinematicScrollTo("owner-inquiry", event);
     const handleMeetJami = (event: MouseEvent) => cinematicScrollTo("story", event);
 
     primingFrame = window.requestAnimationFrame(() => {
