@@ -16,7 +16,7 @@ export default function OwnerLeads({token}:{token:string}){
   useEffect(()=>{void load();},[load]);
   async function change(id:string,status:Status){
     setBusy(true);setError("");
-    try{const r=await fetch(SUPABASE_URL+"/rest/v1/owner_leads?id=eq."+encodeURIComponent(id),{method:"PATCH",headers:{...supabaseHeaders(token),"Content-Type":"application/json",Prefer:"return=representation"},body:JSON.stringify({status})});if(!r.ok)throw Error();const rows=await r.json();if(!rows.length)throw Error();setLeads(current=>current.map(l=>l.id===id?{...l,status}:l));}catch{setError("Unable to save lead status.");}finally{setBusy(false);}
+    try{const r=await fetch(SUPABASE_URL+"/rest/v1/owner_leads?id=eq."+encodeURIComponent(id)+"&select=id,status",{method:"PATCH",headers:{...supabaseHeaders(token),"Content-Type":"application/json",Prefer:"return=representation"},body:JSON.stringify({status})});if(!r.ok)throw Error();const rows=await r.json();if(!rows.length)throw Error();setLeads(current=>current.map(l=>l.id===id?{...l,status}:l));}catch{setError("Unable to save lead status.");}finally{setBusy(false);}
   }
   return <section className={styles.panel} id="leads"><div className={styles.panelTitle}><div><p>Property management</p><h2>Owner leads</h2></div><button type="button" className={styles.secondaryButton} onClick={load} disabled={busy}>Refresh</button></div>
     <p>{leads.filter(l=>l.status==="new").length} new · {leads.filter(l=>l.status==="consultation").length} consultations · {leads.filter(l=>l.status==="converted").length} converted (latest 200)</p>
