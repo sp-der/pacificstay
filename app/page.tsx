@@ -135,7 +135,7 @@ export default function HomePage() {
           <button onClick={() => scrollToId("contact")}>Contact</button>
         </nav>
 
-        <button className="nav-cta desktop-only" onClick={() => scrollToId("contact")}>
+        <button className="nav-cta desktop-only" onClick={() => scrollToId("owner-inquiry")}>
           Discuss your property <ArrowRight size={16} />
         </button>
 
@@ -211,7 +211,7 @@ export default function HomePage() {
             <button className="button button-light" onClick={goToStays}>
               Explore our stays <ArrowRight size={17} />
             </button>
-            <button className="button button-ghost" onClick={() => scrollToId("contact")}>
+            <button className="button button-ghost" onClick={() => scrollToId("owner-inquiry")}>
               Discuss your property
             </button>
           </div>
