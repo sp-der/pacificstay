@@ -294,7 +294,7 @@ export default function HomePage() {
                 <h2 className="display-heading" id="management-solutions-title">Our Full-Service Property Management Solutions</h2>
               </div>
               <p className="lead-copy compact-copy">
-                One connected service, from staging and setup through ongoing management, cleaning, and guest care.
+                Full-service Airbnb and vacation rental management across Oceanside, Carlsbad, Encinitas, Del Mar, and La Jolla, from setup and strategic pricing to cleaning and guest care.
               </p>
             </div>
             <div className="management-solutions-grid">
@@ -415,16 +415,16 @@ export default function HomePage() {
           <div className="contact-main-copy">
             <p className="eyebrow light-eyebrow">Let&apos;s discuss your property</p>
             <h2>Local support starts with a conversation.</h2>
-            <p>Serving Del Mar, La Jolla, Encinitas, Carlsbad, and Oceanside. Reach Jami directly to talk about your short-term rental.</p>
+            <p>Own a vacation rental in Oceanside, Carlsbad, Encinitas, Del Mar, or La Jolla? Reach Jami directly to discuss your property, rental goals, and a personalized management plan.</p>
           </div>
 
           <div className="contact-detail-list">
             <a href="tel:+17604296633"><Phone size={19} /><span><small>Call Jami</small>760-429-6633</span></a>
             <a href={`mailto:${PUBLIC_EMAIL}`}><Mail size={19} /><span><small>Email</small>{PUBLIC_EMAIL}</span></a>
             <div><MapPin size={19} /><span><small>Service area</small>North County Coastal</span></div>
-            <button className="button button-light" onClick={goToStays}>
-              Find a stay <ArrowRight size={17} />
-            </button>
+            <a className="button button-light" href={`mailto:${PUBLIC_EMAIL}?subject=Vacation%20rental%20management%20inquiry`}>
+              Discuss your rental <ArrowRight size={17} />
+            </a>
           </div>
         </div>
       </section>
