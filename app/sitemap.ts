@@ -4,7 +4,7 @@ import { listManagedProperties } from "../lib/server/properties";
 export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = "https://pacificstayproperties.com";
+  const base = "https://www.pacificstayproperties.com";
   const pages: MetadataRoute.Sitemap = [
     { url: base, changeFrequency: "monthly", priority: 1 },
     { url: `${base}/stays`, changeFrequency: "weekly", priority: 0.7 },
