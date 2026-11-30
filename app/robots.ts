@@ -5,8 +5,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/admin/", "/reservation/", "/api/"],
+      disallow: ["/admin", "/reservation/", "/api/"],
     },
-    sitemap: "https://pacificstayproperties.com/sitemap.xml",
+    sitemap: "https://www.pacificstayproperties.com/sitemap.xml",
   };
 }
